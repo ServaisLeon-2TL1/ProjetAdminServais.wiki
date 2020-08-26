@@ -1,0 +1,1 @@
+Pendant le quadri je me suis peu investi dans ce projet. Au contraire en seconde session je voulais absolument réussir ce projet et le finir. Au début j'étais très perdu et j'ai qu'eu peu des progrès, au fur et à mesure j'ai toujours plus compris les différent composant. Pour au final avoir un beau petit projet qui que je pense va beaucoup m'aider pour avoir une base en BAC3.
