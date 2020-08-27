@@ -4,11 +4,11 @@
 
 ### Installer l'image
 
-    -> docker pull servaisleon28/projetadmin:
+    -> docker pull servaisleon28/projetadmin:DNSExterne
 
 ### Check si tout est correct
 
-    -> named-checkzone db.servais /etc/bind/db.servais
+    -> named-checkzone db.servais /etc/bind/zones/db.servais
 
 ### Démarrer l'image
 
