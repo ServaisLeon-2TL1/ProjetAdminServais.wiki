@@ -22,11 +22,11 @@
 
 ### Modifier les zones
 
-/etc/bind/named.conf.local
+/etc/bind/zones/master/named.conf.local.
 
 ### Modifier le fichier de zone
 
-/etc/bind/db.servais
+/etc/bind/zones/db.servais
 
 ### Modifier des options
 
