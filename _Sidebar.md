@@ -4,7 +4,7 @@
 * [Cahier des charges](https://github.com/ServaisLeon-2TL1/ProjetAdminServais/wiki/Cahier-des-charges)
 * [Schéma Woodytoys](https://github.com/ServaisLeon-2TL1/ProjetAdminServais/wiki/Schéma-Woodytoys)
 * [Rapports](https://github.com/ServaisLeon-2TL1/ProjetAdminServais/wiki/Rapports)
-* [Feedback du projet](https://github.com/ServaisLeon-2TL1/ProjetAdminServais/wiki/Ressenti-du-projet)
+* [Feedback du projet](https://github.com/ServaisLeon-2TL1/ProjetAdminServais/wiki/Feedback-du-projet)
 
 
 1. [[Le service DNS]] <br>
