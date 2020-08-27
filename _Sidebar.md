@@ -1,7 +1,9 @@
 **WIKI**
 
-* [Home](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Cahier-des-charges)
+* [Home](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Home)
 * [Cahier des charges](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Cahier-des-charges)
+* [Schéma Woodytoys](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Schéma-Woodytoys)
+* [Rapports](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Rapports)
 * [Feedback du projet](https://github.com/ServaisLeon-2TL1/ProjetAdminAout/wiki/Ressenti-du-projet)
 
 
