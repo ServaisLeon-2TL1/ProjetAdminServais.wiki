@@ -4,12 +4,12 @@
 
 ### Installer l'image
 
-    -> docker pull servaisleon28/projetadmin:
+    -> docker pull servaisleon28/projetadmin:VoIP
 
 
 ### Démarrer l'image
 
-    -> docker run -d -p 5060:5060 servaisleon28/projetadmin: 
+    -> docker run -d -p 5060:5060 servaisleon28/projetadmin:VoIP
 
 ***
 
