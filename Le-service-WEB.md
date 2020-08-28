@@ -23,9 +23,10 @@
 
 ### Pour modifier le WWW -> accesible en externe sous "www.servais.ephec-ti.be"
 
-  1. Dans le dossier "templates" vous pouvez modifier le index.html
-  2. Dans le dossier "static" vous trouverez le css
-
+index.html
 
 ### Pour modifier le B2B -> accesible en externe sous "b2b.servais.ephec-ti.be"
+
+index.php
+
 ### Pour modifier le INTRANET  -> accesible en interne sous "intranet.servais.ephec-ti.be"
