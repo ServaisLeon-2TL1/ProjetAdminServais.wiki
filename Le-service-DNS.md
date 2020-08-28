@@ -12,7 +12,7 @@
 
 ### Démarrer l'image
 
-  docker run -d -p 53:53 servaisleon28/projetadmin: 
+  docker run -d -p 53:53 servaisleon28/projetadmin:DNS
 
     -> -d = Run container in background and print container ID
     -> -p = Publish a container's port(s) to the host
