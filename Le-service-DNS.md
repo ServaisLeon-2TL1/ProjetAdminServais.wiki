@@ -4,7 +4,7 @@
 
 ### Installer l'image
 
-    -> docker pull servaisleon28/projetadmin:DNSExterne
+    -> docker pull servaisleon28/projetadmin:DNS
 
 ### Check si tout est correct
 
