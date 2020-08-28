@@ -4,12 +4,12 @@
 
 ### Installer l'image
 
-    -> docker pull servaisleon28/projetadmin:
+    -> docker pull servaisleon28/projetadmin:WEB
 
 
 ### Démarrer l'image
 
-  docker run -d -p 80:80 servaisleon28/projetadmin: 
+  docker run -d -p 80:80 servaisleon28/projetadmin:WEB
 
     -> -d = Run container in background and print container ID
     -> -p = Publish a container's port(s) to the host
